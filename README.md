@@ -50,8 +50,3 @@ The solution simulates a real-world **Applicant Tracking System (ATS)** used by 
 - Faster shortlisting of candidates  
 - Identifies skills gaps and strengths  
 - Provides recruiters a **quantitative, explainable ranking**  
-
----
-
-👩‍💻 **Author**  
-Gopi Priya Jamana  
